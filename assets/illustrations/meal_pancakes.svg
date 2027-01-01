@@ -1,0 +1,14 @@
+<svg viewBox="0 0 160 120" xmlns="http://www.w3.org/2000/svg">
+  <ellipse cx="80" cy="92" rx="62" ry="14" fill="#FFFFFF"/>
+  <ellipse cx="80" cy="88" rx="52" ry="10" fill="#F0F4FF"/>
+  <ellipse cx="80" cy="78" rx="38" ry="10" fill="#E8A85A"/>
+  <ellipse cx="80" cy="67" rx="36" ry="10" fill="#F2BA6C"/>
+  <ellipse cx="80" cy="56" rx="34" ry="10" fill="#F7CB82"/>
+  <!-- Honey drizzle -->
+  <path d="M58 52 C68 58, 72 68, 76 62 C80 56, 86 68, 92 60 C98 52, 102 58, 102 52 Z" fill="#E08E26" opacity="0.85"/>
+  <!-- Blueberries -->
+  <circle cx="70" cy="48" r="6" fill="#5D6BBF"/>
+  <circle cx="82" cy="45" r="7" fill="#7482D9"/>
+  <circle cx="94" cy="49" r="5.5" fill="#5D6BBF"/>
+  <circle cx="80" cy="38" r="4.5" fill="#C58BF2"/>
+</svg>

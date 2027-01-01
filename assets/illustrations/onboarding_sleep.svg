@@ -1,0 +1,39 @@
+<svg viewBox="0 0 320 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="blob4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#92A3FD" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C58BF2" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="lounge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C58BF2"/>
+      <stop offset="100%" stop-color="#92A3FD"/>
+    </linearGradient>
+  </defs>
+  <path d="M58 205 C32 145, 76 64, 158 56 C242 48, 286 122, 264 196 C246 254, 186 270, 120 260 C82 254, 68 230, 58 205 Z" fill="url(#blob4)"/>
+  <!-- Serene crescent moon & stars -->
+  <path d="M236 78 A22 22 0 1 0 250 112 A17 17 0 1 1 236 78 Z" fill="#FFFFFF"/>
+  <circle cx="88" cy="92" r="4" fill="#FFFFFF"/>
+  <circle cx="106" cy="74" r="2.8" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="212" cy="72" r="3.2" fill="#FFFFFF" opacity="0.85"/>
+  <!-- Cushion -->
+  <ellipse cx="160" cy="244" rx="74" ry="18" fill="#2B3054" opacity="0.16"/>
+  <ellipse cx="160" cy="236" rx="68" ry="17" fill="#FFFFFF"/>
+  <ellipse cx="160" cy="232" rx="64" ry="13" fill="#EAF0FF"/>
+  <!-- Cross-legged modest loungewear pants -->
+  <path d="M104 222 C106 196, 214 196, 216 222 C216 234, 192 238, 160 238 C128 238, 104 234, 104 222 Z" fill="#2D325A"/>
+  <!-- Modest loose long-sleeve top -->
+  <path d="M126 142 C126 126, 142 120, 160 120 C178 120, 194 126, 194 142 L202 206 C202 214, 184 218, 160 218 C136 218, 118 214, 118 206 Z" fill="url(#lounge)"/>
+  <!-- Peaceful arms resting -->
+  <path d="M126 138 L98 184 C96 190, 102 198, 110 198 L128 196" fill="none" stroke="#B792F5" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M194 138 L222 184 C224 190, 218 198, 210 198 L192 196" fill="none" stroke="#B792F5" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="114" cy="197" r="6.5" fill="#F4CEB8"/>
+  <circle cx="206" cy="197" r="6.5" fill="#F4CEB8"/>
+  <!-- Modest draped white hijab -->
+  <path d="M160 72 C136 72, 124 89, 124 114 C124 132, 138 144, 160 148 C182 144, 196 132, 196 114 C196 89, 184 72, 160 72 Z" fill="#FFFFFF"/>
+  <path d="M160 72 C136 72, 124 89, 124 114" fill="none" stroke="#92A3FD" stroke-opacity="0.2" stroke-width="4"/>
+  <!-- Peaceful face eyes closed -->
+  <ellipse cx="160" cy="105" rx="16.5" ry="19" fill="#F4CEB8"/>
+  <path d="M150 105 Q154 109 158 105" fill="none" stroke="#2A2E52" stroke-width="2" stroke-linecap="round"/>
+  <path d="M162 105 Q166 109 170 105" fill="none" stroke="#2A2E52" stroke-width="2" stroke-linecap="round"/>
+  <path d="M155 115 Q160 119 165 115" fill="none" stroke="#C77B72" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="120" cy="120" r="96" fill="#FFFFFF" fill-opacity="0.16"/>
+  <circle cx="120" cy="120" r="74" fill="#FFFFFF" fill-opacity="0.18"/>
+  <ellipse cx="120" cy="204" rx="48" ry="8" fill="#2A2E52" opacity="0.15"/>
+  <!-- Modest hijabi runner figure -->
+  <path d="M110 132 L80 166 L88 198 L102 196 L96 170 L124 144 Z" fill="#2A2E52"/>
+  <path d="M122 132 L152 164 L162 198 L146 200 L138 172 L112 146 Z" fill="#373D6A"/>
+  <path d="M98 84 C98 72, 142 72, 144 84 L148 140 C134 146, 108 146, 94 140 Z" fill="#FFFFFF"/>
+  <path d="M100 84 L74 106 L84 116 L108 98 Z" fill="#EAF0FF"/>
+  <path d="M140 84 L168 104 L160 116 L132 100 Z" fill="#EAF0FF"/>
+  <path d="M121 38 C104 38, 95 50, 95 66 C95 79, 106 88, 121 90 C136 88, 147 79, 147 66 C147 50, 138 38, 121 38 Z" fill="#EEA4CE"/>
+  <ellipse cx="123" cy="63" rx="13" ry="15" fill="#F4CEB8"/>
+  <circle cx="128" cy="62" r="1.8" fill="#2A2E52"/>
+  <path d="M123 70 Q128 73 132 69" fill="none" stroke="#C77B72" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

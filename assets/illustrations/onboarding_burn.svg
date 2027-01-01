@@ -1,0 +1,46 @@
+<svg viewBox="0 0 320 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="blob2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9DCEFF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#92A3FD" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#92A3FD"/>
+      <stop offset="100%" stop-color="#6F86F7"/>
+    </linearGradient>
+  </defs>
+  <path d="M52 178 C44 102, 102 48, 178 52 C248 56, 282 118, 266 184 C250 248, 178 268, 114 252 C74 242, 56 218, 52 178 Z" fill="url(#blob2)"/>
+  <!-- Speed lines -->
+  <line x1="48" y1="122" x2="92" y2="122" stroke="#92A3FD" stroke-width="4" stroke-linecap="round" opacity="0.45"/>
+  <line x1="36" y1="146" x2="80" y2="146" stroke="#C58BF2" stroke-width="3.5" stroke-linecap="round" opacity="0.45"/>
+  <line x1="58" y1="172" x2="94" y2="172" stroke="#9DCEFF" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  <ellipse cx="165" cy="264" rx="76" ry="10" fill="#92A3FD" opacity="0.22"/>
+  <!-- Small flame/energy badge -->
+  <circle cx="242" cy="96" r="20" fill="#FFFFFF" opacity="0.92"/>
+  <path d="M242 82 C247 89, 250 93, 250 99 A8 8 0 1 1 234 99 C234 95, 237 91, 240 88 C240 92, 243 93, 243 88 Z" fill="#EEA4CE"/>
+  <!-- Modest Male Runner -->
+  <!-- Back leg loose jogger -->
+  <path d="M148 166 L104 206 L112 248 L128 246 L124 212 L166 180 Z" fill="#23284A"/>
+  <!-- Back shoe -->
+  <path d="M98 250 L126 244 L132 252 L102 258 Z" fill="#FFFFFF"/>
+  <path d="M100 256 L131 250 L132 253 L101 259 Z" fill="#C58BF2"/>
+  <!-- Front leg loose jogger -->
+  <path d="M162 166 L202 204 L212 252 L192 254 L182 212 L148 182 Z" fill="#2E345E"/>
+  <!-- Front shoe -->
+  <path d="M190 254 L220 250 L225 259 L191 262 Z" fill="#FFFFFF"/>
+  <path d="M191 260 L225 257 L225 260 L191 263 Z" fill="#92A3FD"/>
+  <!-- Modest loose long-sleeve athletic sweatshirt -->
+  <path d="M138 106 C140 95, 152 90, 166 92 C180 94, 190 102, 188 114 L180 174 C178 180, 144 182, 138 174 Z" fill="url(#top)"/>
+  <!-- Athletic stripe accent -->
+  <path d="M148 118 L184 128" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+  <!-- Arms in long sleeves -->
+  <path d="M146 106 L110 132 L120 144 L152 122 Z" fill="#6F86F7"/>
+  <circle cx="110" cy="141" r="6" fill="#E8BEAC"/>
+  <path d="M178 108 L216 130 L210 145 L172 126 Z" fill="url(#top)"/>
+  <circle cx="218" cy="136" r="6" fill="#E8BEAC"/>
+  <!-- Head & short neat hair -->
+  <circle cx="168" cy="73" r="19" fill="#E8BEAC"/>
+  <path d="M150 69 C150 53, 178 48, 186 64 C180 61, 167 62, 159 69 C155 72, 153 76, 152 80 Z" fill="#2A2E52"/>
+  <circle cx="177" cy="73" r="2" fill="#2A2E52"/>
+  <path d="M174 82 Q180 85 184 81" fill="none" stroke="#B67668" stroke-width="2" stroke-linecap="round"/>
+</svg>

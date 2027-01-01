@@ -1,0 +1,45 @@
+<svg viewBox="0 0 320 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="blob3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C58BF2" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#9DCEFF" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9DCEFF"/>
+      <stop offset="100%" stop-color="#92A3FD"/>
+    </linearGradient>
+  </defs>
+  <path d="M62 200 C36 140, 74 62, 160 56 C236 50, 282 114, 266 188 C252 248, 186 270, 122 258 C88 252, 72 224, 62 200 Z" fill="url(#blob3)"/>
+  <ellipse cx="160" cy="264" rx="80" ry="10" fill="#92A3FD" opacity="0.2"/>
+  <!-- Floating leaf accent -->
+  <path d="M84 94 C72 80, 90 66, 102 82 C104 90, 96 100, 84 94 Z" fill="#82D8A3" opacity="0.8"/>
+  <circle cx="238" cy="100" r="14" fill="#FFFFFF" opacity="0.9"/>
+  <path d="M238 92 A8 8 0 1 0 246 100 A6 6 0 0 1 238 92 Z" fill="#EEA4CE"/>
+  <!-- Body modest long sleeve shirt + dark apron -->
+  <path d="M114 134 C114 114, 132 106, 160 106 C188 106, 206 114, 206 134 L214 252 L106 252 Z" fill="url(#shirt)"/>
+  <!-- Modest apron -->
+  <path d="M132 128 L188 128 L198 252 L122 252 Z" fill="#2B3054"/>
+  <path d="M140 108 L142 130 M180 108 L178 130" stroke="#2B3054" stroke-width="5" stroke-linecap="round"/>
+  <!-- Long sleeves holding healthy bowl -->
+  <path d="M114 132 L102 182 L124 190 L132 152 Z" fill="#7E93FA"/>
+  <path d="M206 132 L218 182 L196 190 L188 152 Z" fill="#7E93FA"/>
+  <!-- Healthy bowl -->
+  <path d="M108 184 L212 184 C208 218, 186 232, 160 232 C134 232, 112 218, 108 184 Z" fill="#FFFFFF"/>
+  <path d="M112 184 L208 184 L206 191 L114 191 Z" fill="#92A3FD"/>
+  <!-- Colorful fresh foods inside bowl -->
+  <circle cx="136" cy="176" r="14" fill="#6FD195"/>
+  <circle cx="160" cy="171" r="15" fill="#82DF9F"/>
+  <circle cx="184" cy="176" r="13" fill="#6FD195"/>
+  <circle cx="148" cy="168" r="7" fill="#FF8C8C"/>
+  <circle cx="174" cy="166" r="6" fill="#FFD166"/>
+  <circle cx="162" cy="178" r="5" fill="#C58BF2"/>
+  <!-- Hands -->
+  <circle cx="114" cy="192" r="8" fill="#E8BEAC"/>
+  <circle cx="206" cy="192" r="8" fill="#E8BEAC"/>
+  <!-- Head -->
+  <circle cx="160" cy="76" r="24" fill="#E8BEAC"/>
+  <path d="M137 70 C138 48, 182 48, 183 70 C176 62, 160 60, 146 66 Z" fill="#2A2E52"/>
+  <circle cx="152" cy="76" r="2.2" fill="#2A2E52"/>
+  <circle cx="168" cy="76" r="2.2" fill="#2A2E52"/>
+  <path d="M153 86 Q160 92 167 86" fill="none" stroke="#B67668" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg viewBox="0 0 320 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ball" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EEA4CE"/>
+      <stop offset="100%" stop-color="#C58BF2"/>
+    </linearGradient>
+    <linearGradient id="tunicP" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#92A3FD"/>
+      <stop offset="100%" stop-color="#9DCEFF"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="160" cy="232" rx="108" ry="12" fill="#92A3FD" opacity="0.2"/>
+  <path d="M56 172 C34 112, 86 42, 174 44 C244 46, 286 106, 266 176 C248 228, 100 242, 56 172 Z" fill="#92A3FD" opacity="0.14"/>
+  <!-- Stability ball -->
+  <circle cx="152" cy="176" r="56" fill="url(#ball)"/>
+  <path d="M116 146 C132 132, 160 128, 182 138" fill="none" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="5" stroke-linecap="round"/>
+  <!-- Modest hijabi woman seated calmly -->
+  <path d="M172 152 L212 192 L224 226 L206 228 L194 198 L160 168 Z" fill="#2A2E52"/>
+  <path d="M204 226 L232 224 L235 231 L206 232 Z" fill="#FFFFFF"/>
+  <path d="M142 96 C142 84, 174 84, 176 96 L186 154 L134 154 Z" fill="url(#tunicP)"/>
+  <path d="M150 100 L122 132 L134 140 L158 116 Z" fill="#7D92F8"/>
+  <path d="M168 100 L198 134 L186 142 L162 118 Z" fill="url(#tunicP)"/>
+  <circle cx="123" cy="136" r="5.5" fill="#F4CEB8"/>
+  <circle cx="195" cy="139" r="5.5" fill="#F4CEB8"/>
+  <path d="M159 48 C142 48, 132 61, 132 78 C132 92, 144 102, 159 105 C174 102, 186 92, 186 78 C186 61, 176 48, 159 48 Z" fill="#C58BF2"/>
+  <ellipse cx="159" cy="74" rx="14" ry="16" fill="#F4CEB8"/>
+  <circle cx="154" cy="72" r="1.8" fill="#2A2E52"/>
+  <circle cx="164" cy="72" r="1.8" fill="#2A2E52"/>
+  <path d="M154 80 Q159 84 164 80" fill="none" stroke="#C77B72" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

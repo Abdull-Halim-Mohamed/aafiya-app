@@ -1,0 +1,27 @@
+<svg viewBox="0 0 320 260" xmlns="http://www.w3.org/2000/svg">
+  <path d="M46 168 C36 96, 98 34, 178 42 C248 48, 286 112, 266 178 C246 238, 166 254, 102 238 C68 230, 52 204, 46 168 Z" fill="#92A3FD" opacity="0.16"/>
+  <circle cx="88" cy="70" r="8" fill="#EEA4CE" opacity="0.65"/>
+  <circle cx="242" cy="78" r="6" fill="#92A3FD" opacity="0.65"/>
+  <circle cx="222" cy="212" r="5" fill="#C58BF2" opacity="0.6"/>
+  <ellipse cx="160" cy="236" rx="86" ry="10" fill="#92A3FD" opacity="0.22"/>
+  <!-- Modest man cheering -->
+  <path d="M98 158 L138 158 L142 228 L124 228 L118 182 L112 228 L94 228 Z" fill="#2A2E52"/>
+  <path d="M92 98 C92 86, 144 86, 144 98 L146 162 L90 162 Z" fill="#92A3FD"/>
+  <path d="M94 98 L72 68 L84 62 L104 92 Z" fill="#92A3FD"/>
+  <path d="M142 98 L162 72 L152 64 L132 92 Z" fill="#92A3FD"/>
+  <circle cx="118" cy="68" r="17" fill="#E8BEAC"/>
+  <path d="M101 64 C103 48, 133 48, 135 64 Z" fill="#2A2E52"/>
+  <circle cx="113" cy="68" r="1.8" fill="#2A2E52"/>
+  <circle cx="123" cy="68" r="1.8" fill="#2A2E52"/>
+  <path d="M113 75 Q118 79 123 75" fill="none" stroke="#B67668" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Modest hijabi woman smiling -->
+  <path d="M178 164 L218 164 L224 228 L206 228 L198 186 L190 228 L172 228 Z" fill="#2A2E52"/>
+  <path d="M170 108 C170 96, 224 96, 224 108 L230 172 L166 172 Z" fill="#C58BF2"/>
+  <path d="M174 112 L156 142 L166 148 L184 122 Z" fill="#B792F5"/>
+  <path d="M220 112 L244 82 L234 74 L212 104 Z" fill="#B792F5"/>
+  <path d="M197 58 C180 58, 170 72, 170 88 C170 102, 182 112, 197 115 C212 112, 224 102, 224 88 C224 72, 214 58, 197 58 Z" fill="#EEA4CE"/>
+  <ellipse cx="197" cy="84" rx="14" ry="16" fill="#F4CEB8"/>
+  <circle cx="192" cy="82" r="1.8" fill="#2A2E52"/>
+  <circle cx="202" cy="82" r="1.8" fill="#2A2E52"/>
+  <path d="M192 90 Q197 94 202 90" fill="none" stroke="#C77B72" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,11 @@
+.dart_tool/
+.packages
+.pub/
+build/
+.gradle/
+.idea/
+*.iml
+android/local.properties
+android/app/debug/
+android/app/profile/
+android/app/release/

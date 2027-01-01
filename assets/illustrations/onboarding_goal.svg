@@ -1,0 +1,58 @@
+<svg viewBox="0 0 320 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="blob1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#92A3FD" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#C58BF2" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="tunic" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#92A3FD"/>
+      <stop offset="100%" stop-color="#7B8EF5"/>
+    </linearGradient>
+    <linearGradient id="hijab" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C58BF2"/>
+      <stop offset="100%" stop-color="#EEA4CE"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft pastel backdrop blobs -->
+  <path d="M55 215 C30 155, 65 70, 145 55 C215 42, 275 90, 270 165 C265 235, 200 268, 130 262 C85 258, 68 242, 55 215 Z" fill="url(#blob1)"/>
+  <circle cx="88" cy="86" r="10" fill="#EEA4CE" opacity="0.55"/>
+  <circle cx="242" cy="96" r="7" fill="#92A3FD" opacity="0.6"/>
+  <rect x="218" y="218" width="16" height="16" rx="4" transform="rotate(18 226 226)" fill="#9DCEFF" opacity="0.6"/>
+  <!-- Ground shadow -->
+  <ellipse cx="160" cy="264" rx="76" ry="11" fill="#92A3FD" opacity="0.22"/>
+  <!-- Floating wellness rings -->
+  <path d="M225 142 C245 130, 258 148, 244 166" fill="none" stroke="#92A3FD" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <circle cx="76" cy="186" r="18" fill="#FFFFFF" opacity="0.9"/>
+  <path d="M68 186 L74 192 L85 179" fill="none" stroke="#92A3FD" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Modest Hijabi Woman stretching gracefully -->
+  <!-- Shoes -->
+  <path d="M124 256 C122 251, 134 247, 142 251 L148 258 C148 261, 126 262, 124 256 Z" fill="#FFFFFF"/>
+  <path d="M124 258 L148 259 L146 262 L126 262 Z" fill="#92A3FD"/>
+  <path d="M180 256 C178 251, 190 247, 198 251 L204 258 C204 261, 182 262, 180 256 Z" fill="#FFFFFF"/>
+  <path d="M180 258 L204 259 L202 262 L182 262 Z" fill="#92A3FD"/>
+  <!-- Loose full-length navy joggers -->
+  <path d="M137 178 L183 178 L195 251 L176 251 L160 202 L144 251 L126 251 Z" fill="#2A2E52"/>
+  <path d="M137 178 L156 178 L146 248 L131 248 Z" fill="#353A66" opacity="0.65"/>
+  <!-- Modest loose long athletic hoodie/tunic -->
+  <path d="M129 114 C129 102, 144 96, 160 96 C176 96, 191 102, 191 114 L200 182 C200 188, 192 192, 160 192 C128 192, 120 188, 120 182 Z" fill="url(#tunic)"/>
+  <!-- Tunic gentle fold accent -->
+  <path d="M138 148 Q160 156 182 148" fill="none" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Loose long sleeves reaching gracefully outward -->
+  <path d="M131 108 L94 128 C89 131, 90 140, 96 142 L134 128 Z" fill="url(#tunic)"/>
+  <circle cx="91" cy="136" r="6.5" fill="#F1C7B1"/>
+  <path d="M189 108 L224 92 C230 90, 234 97, 229 102 L189 128 Z" fill="url(#tunic)"/>
+  <circle cx="230" cy="95" r="6.5" fill="#F1C7B1"/>
+  <!-- Hijab drape over shoulders & head -->
+  <path d="M160 54 C140 54, 128 69, 128 89 C128 106, 138 119, 160 123 C182 119, 192 106, 192 89 C192 69, 180 54, 160 54 Z" fill="url(#hijab)"/>
+  <!-- Face -->
+  <ellipse cx="160" cy="83" rx="16" ry="18.5" fill="#F4CEB8"/>
+  <!-- Gentle closed eyes/smile -->
+  <circle cx="154" cy="81" r="2" fill="#2A2E52"/>
+  <circle cx="166" cy="81" r="2" fill="#2A2E52"/>
+  <path d="M154 89 Q160 94 166 89" fill="none" stroke="#C77B72" stroke-width="2" stroke-linecap="round"/>
+  <!-- Subtle blush -->
+  <circle cx="149" cy="86" r="3" fill="#EEA4CE" opacity="0.45"/>
+  <circle cx="171" cy="86" r="3" fill="#EEA4CE" opacity="0.45"/>
+  <!-- Soft hijab highlight -->
+  <path d="M139 74 C143 63, 152 59, 163 60" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="3" stroke-linecap="round"/>
+</svg>

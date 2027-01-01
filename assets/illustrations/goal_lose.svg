@@ -1,0 +1,15 @@
+<svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="120" cy="120" r="96" fill="#FFFFFF" fill-opacity="0.16"/>
+  <circle cx="120" cy="120" r="74" fill="#FFFFFF" fill-opacity="0.18"/>
+  <ellipse cx="120" cy="204" rx="48" ry="8" fill="#2A2E52" opacity="0.15"/>
+  <!-- Modest energetic jumping/walking figure -->
+  <path d="M102 136 L138 136 L146 196 L128 196 L120 158 L110 196 L94 196 Z" fill="#2A2E52"/>
+  <path d="M96 80 C96 68, 144 68, 144 80 L148 140 L92 140 Z" fill="#FFFFFF"/>
+  <path d="M98 82 L68 58 L78 48 L108 74 Z" fill="#EAF0FF"/>
+  <path d="M142 82 L172 58 L162 48 L132 74 Z" fill="#EAF0FF"/>
+  <circle cx="120" cy="48" r="16" fill="#E8BEAC"/>
+  <path d="M104 44 C106 30, 134 30, 136 44 Z" fill="#2A2E52"/>
+  <circle cx="115" cy="48" r="1.8" fill="#2A2E52"/>
+  <circle cx="125" cy="48" r="1.8" fill="#2A2E52"/>
+  <path d="M115 55 Q120 59 125 55" fill="none" stroke="#B67668" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
